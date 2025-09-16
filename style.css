@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+/*Seletor de elemento */
+button{
+    color: darkblue;
+}
+
+/*Seletor de classe 
+.button{
+    color: darkgreen;
+}
+/*Seletor de ID 
+#button{
+    color: darkred;
+}*/
+
+button{
+    background-color: rgb(10, 2, 53);
+    border: none;
+    padding: 10px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    color: white;
+}
+header{
+    width: 100%;
+    background-color: #e10a0ad5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 24px;
+}
+main div{
+    margin-bottom: 12px;
+}
+img{
+    display: flex;
+    max-width: 468px;
+}
